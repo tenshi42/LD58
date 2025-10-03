@@ -1,0 +1,4 @@
+repository "LD 58@a_NoName_0@cloud"
+  path "/"
+    br "/main"
+    co "/main"
